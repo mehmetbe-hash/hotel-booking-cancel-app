@@ -40,3 +40,6 @@ Binary classification project predicting hotel reservation cancellations using a
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+## Live Demo
+Streamlit App: https://hotel-booking-cancel-app.streamlit.app
